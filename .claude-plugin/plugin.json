@@ -1,0 +1,12 @@
+{
+  "name": "agent-accountability",
+  "displayName": "Agent accountability",
+  "version": "0.1.0",
+  "description": "Inventory tool calls, add hash-chained decision records, verify the log, and write ACCOUNTABILITY.md.",
+  "author": {
+    "name": "Anna A. MacMillan"
+  },
+  "license": "Apache-2.0",
+  "keywords": ["accountability", "decision-records", "agent-skills"],
+  "skills": ["./skills/"]
+}

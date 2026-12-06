@@ -1,0 +1,22 @@
+{
+  "name": "agent-accountability",
+  "owner": {
+    "name": "Anna A. MacMillan"
+  },
+  "metadata": {
+    "description": "Private marketplace for the agent-accountability plugin.",
+    "version": "0.1.0"
+  },
+  "plugins": [
+    {
+      "name": "agent-accountability",
+      "source": "./",
+      "description": "Inventory tool calls, add hash-chained decision records, verify the log, and write ACCOUNTABILITY.md.",
+      "version": "0.1.0",
+      "author": {
+        "name": "Anna A. MacMillan"
+      },
+      "license": "Apache-2.0"
+    }
+  ]
+}

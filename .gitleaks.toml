@@ -1,0 +1,15 @@
+title = "agent-accountability"
+
+[extend]
+useDefault = true
+
+[allowlist]
+description = "Test fixtures and documentation use SHA-256 digests, not credentials."
+paths = [
+  '''schema/decision-record\.schema\.json''',
+  '''docs/explainer\.md''',
+  '''scripts/install_gitleaks\.sh''',
+]
+regexes = [
+  '''sha256:[0-9a-f]{64}''',
+]
